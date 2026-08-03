@@ -13,7 +13,6 @@ import Login from "./Login";
 import Messages from "./table";
 import AddSkills from "./addskills";
 import AddSkillsForm from "./addskillsform";
-import photo from "./photo.jpg"
 
 
 function App() {
