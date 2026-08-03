@@ -17,8 +17,7 @@ body{
     background-attachment: fixed;
     color: rgb(237, 234, 234);
     font-size: medium;
-    text-transform: none;
-    
+    text-transform: capitalize;
 }
 .portfolio{
   max-width: 1200px;
