@@ -1,0 +1,40 @@
+
+.skills {
+  padding: 60px 20px;
+  background: #e3e4e1c4;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 36px;
+  text-align: center;
+  color: black;
+  margin-bottom: 30px;
+}
+
+
+.skills-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+}
+
+.skills-list li {
+  background: linear-gradient(135deg, #ae78c2, #ad5434);
+  color: rgb(11, 6, 6);
+  padding: 15px 25px;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.skills-list li:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #52394d, #496595);
+}

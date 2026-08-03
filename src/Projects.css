@@ -1,0 +1,124 @@
+.projects {
+  width: 75%;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.projects h1,
+.projects h3 {
+  text-align: center;
+  color: #333;
+}
+
+.projects form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+.projects input,
+.projects textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.projects textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.projects button {
+  width: fit-content;
+  padding: 10px 22px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.projects button:hover {
+  background: #0056b3;
+}
+
+.project-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.project-table th {
+  background: #75015a;
+  color: rgb(244, 244, 244);
+  padding: 12px;
+  text-align: center;
+}
+
+.project-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  color: darkblue;
+  font-size: medium;
+}
+
+.project-table tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.project-table tr:hover {
+  background: #e9ecef;
+}
+
+.edit-btn {
+  background: #28a745;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #218838;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #b52a37;
+}
+
+@media (max-width: 768px) {
+  .projects {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .project-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .projects button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

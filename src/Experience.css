@@ -1,0 +1,134 @@
+.experience-container {
+  width: 80%;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.experience-container h2,
+.experience-container h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.experience-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.experience-container input,
+.experience-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.experience-container input:focus,
+.experience-container textarea:focus {
+  border-color: #007bff;
+}
+
+.experience-container textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.experience-container form button {
+  width: 220px;
+  padding: 12px;
+  margin: 10px auto;
+  background: #3b0717;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.experience-container form button:hover {
+  background: #03376e;
+}
+
+.experience-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  color: #090a0b;
+}
+
+.experience-table th {
+  background: #dcdfb3;
+  color: rgb(0, 0, 0);
+  padding: 12px;
+  text-align: center;
+}
+
+.experience-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.experience-table tr:nth-child(even) {
+  background: #c4d3e3;
+}
+
+.experience-table tr:hover {
+  background: #fbfdff;
+}
+
+.edit-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #218838;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+@media (max-width: 768px) {
+  .experience-container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .experience-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .experience-container form button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,192 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: century, sans-serif;
+}
+  
+body{
+    margin:0;
+    padding:0;
+    background-image: linear-gradient(rgba(17, 17, 28, 0.6), rgba(10, 16, 26, 0.6)),
+    url("https://images.unsplash.com/photo-1610465299993-e6675c9f9efa?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: rgb(237, 234, 234);
+    font-size: medium;
+    text-transform: none;
+    
+}
+.portfolio{
+  max-width: 1200px;
+  margin: auto;
+  text-align: left;
+
+}
+.profile-img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 20px rgba(255,183,0,0.8);
+    margin-bottom:25px;
+    transition:0.4s;
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 35px orange;
+}
+nav {
+  background-color: #1b1515;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 30px;
+}
+
+nav h2 {
+  color: #f4f4f4;
+  text-align: center;
+  margin-bottom:20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  text-align: center;
+}
+
+nav ul li {
+  margin-left: 25px;
+  text-align: center;
+}
+
+nav ul li:hover {
+  color: #861553;
+}
+section{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    padding:40px;
+     background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+    transition:.4s;
+}
+section:hover{
+    transform:translateY(-8px);
+}
+section {
+  padding: 30px;
+   margin-bottom:10px;
+   letter-spacing:1px;
+   text-align: center;
+   font-size: 30px;
+   
+}
+
+section h2 {
+  color: #e4decf;
+  margin-bottom: 20px;
+  text-align:center;
+  font-size: 50px;
+}
+
+section:first-of-type {
+
+  text-align: center;
+  padding: 100px 20px;
+}
+
+section:first-of-type h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+section:first-of-type h2 {
+  color:rgb(254, 249, 249);
+  margin-bottom: 20px;
+}
+
+section:first-of-type p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+
+button {
+  margin: 15px 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fcfcfc;
+  color: rgb(15, 9, 9);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5b4723;
+}
+
+
+.skills ul {
+  list-style: none;
+  margin:0;
+  padding:0;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+.contact-card{
+    width:300px;
+    margin:auto;
+    padding:35px;
+    background:rgba(255,255,255,.12);
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+input,
+textarea{
+
+width:50%;
+padding:15px;
+margin:15px 0;
+
+border:none;
+outline:none;
+
+border-radius:10px;
+
+font-size:17px;
+
+background:rgba(255,255,255,.9);
+
+}
+.contact textarea {
+  width: 100%;
+  max-width: 100px;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 7px;
+  outline: medium none;
+  color: rgb(7, 5, 5);
+  text-align: center;
+  
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+

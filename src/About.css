@@ -1,0 +1,30 @@
+
+.about {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #cdcea2c7;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+
+.about h2 {
+  color: #121486;
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background-color: rgb(121, 130, 130);
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+
+.about p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #590303;
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
