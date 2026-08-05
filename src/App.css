@@ -1,23 +1,28 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: century, sans-serif;
+  font-family: 'Outfit', sans-serif;
 }
   
 body{
     margin:0;
     padding:0;
     background-image: linear-gradient(rgba(17, 17, 28, 0.6), rgba(10, 16, 26, 0.6)),
-    url("https://images.unsplash.com/photo-1610465299993-e6675c9f9efa?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    url("https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    color: rgb(237, 234, 234);
+    color: rgb(6, 4, 4);
     font-size: medium;
     text-transform: capitalize;
+  
+
+     animation:bgMove 15s infinite alternate;
 }
 .portfolio{
   max-width: 1200px;
@@ -41,32 +46,50 @@ body{
     box-shadow:0 0 35px orange;
 }
 nav {
-  background-color: #1b1515;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 30px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background:#ccbdbd04;
+    backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(207, 162, 162, 0.2);
+   box-shadow: 0 2px 10px rgba(16, 47, 183, 0.4);
 }
 
-nav h2 {
-  color: #f4f4f4;
-  text-align: center;
-  margin-bottom:20px;
-}
-
-nav ul {
+.nav-links {
   display: flex;
   list-style: none;
-  text-align: center;
+  gap: 30px;
 }
 
-nav ul li {
-  margin-left: 25px;
-  text-align: center;
+.nav-links li {
+  position: relative;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  color: black; /* Change to your preferred color */
+  transition: color 0.3s ease;
 }
 
-nav ul li:hover {
-  color: #861553;
+/* Underline */
+.nav-links li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #022329; /* Underline color */
+  transition: width 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links li:hover {
+  color: #450509;
+}
+
+.nav-links li:hover::after {
+  width: 100%;
 }
 section{
     width:90%;
@@ -77,24 +100,44 @@ section{
     border-radius:20px;
     box-shadow:0 10px 25px rgba(0,0,0,.4);
     transition:.4s;
+    font-family: 'Inter', sans-serif;
+   
+
 }
 section:hover{
     transform:translateY(-8px);
+      box-shadow:0 15px 35px rgba(9, 99, 234, 0.279);
 }
 section {
   padding: 30px;
-   margin-bottom:10px;
+   margin-bottom:20px;
    letter-spacing:1px;
    text-align: center;
-   font-size: 30px;
+      font-size: 25px;
+   color: rgb(14, 6, 6);
+   animation: bgmove 60s ease-in-out infinite alternate;
    
+}
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }
 
 section h2 {
-  color: #e4decf;
+  color: #05113a;
   margin-bottom: 20px;
   text-align:center;
-  font-size: 50px;
+  font-size: 30px;
+  font-style:normal;
+  font-family:cursive;
+  
 }
 
 section:first-of-type {
@@ -104,19 +147,22 @@ section:first-of-type {
 }
 
 section:first-of-type h1 {
-  font-size: 45px;
+  font-size: 30px;
   margin-bottom: 20px;
+   font-family: 'Poppins', sans-serif;
 }
 
 section:first-of-type h2 {
-  color:rgb(254, 249, 249);
+  color:rgb(0, 0, 0);
   margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
 }
 
 section:first-of-type p {
   max-width: 600px;
   margin: auto;
   line-height: 1.6;
+ font-family: 'Inter', sans-serif;
 }
 
 
@@ -132,7 +178,9 @@ button {
 }
 
 button:hover {
-  background-color: #5b4723;
+  background-color: #e697e4;
+  transform:translateY(-4px);
+   box-shadow:0 10px 20px rgba(255,105,180,.5);
 }
 
 
@@ -149,7 +197,10 @@ ul li {
     width:300px;
     margin:auto;
     padding:35px;
-    background:rgba(255,255,255,.12);
+
+    background:rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.2);
+
     border-radius:20px;
     box-shadow:0 10px 30px rgba(0,0,0,.4);
 }
@@ -187,5 +238,12 @@ textarea {
   height: 120px;
   resize: none;
 }
-
+@keyframes bgMove{
+    from{
+        background-position:center top;
+    }
+    to{
+        background-position:center bottom;
+    }
+}
 

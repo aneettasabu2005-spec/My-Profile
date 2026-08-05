@@ -2,9 +2,10 @@
   width: 75%;
   margin: 40px auto;
   padding: 20px;
-  background: #ffffff;
+  background: #ffffff6f;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition:.4s;
 }
 
 .projects h1,
@@ -37,7 +38,7 @@
 .projects button {
   width: fit-content;
   padding: 10px 22px;
-  background: #007bff;
+  background: #070b0e;
   color: white;
   border: none;
   border-radius: 6px;
@@ -47,7 +48,7 @@
 }
 
 .projects button:hover {
-  background: #0056b3;
+  background: #022a54;
 }
 
 .project-table {

@@ -1,15 +1,17 @@
 
 .skills {
   padding: 60px 20px;
-  background: #e3e4e1c4;
+  background: #e3e4e11e;
   text-align: center;
+  box-shadow:0 10px 25px rgba(41, 22, 22, 0.066);
+    transition:.4s;
 }
 
 .skills h2 {
   font-size: 36px;
   text-align: center;
-  color: black;
-  margin-bottom: 30px;
+  color: rgb(11, 8, 8);
+  margin-bottom: 30px;;
 }
 
 

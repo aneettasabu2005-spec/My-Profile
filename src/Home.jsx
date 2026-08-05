@@ -84,7 +84,7 @@ useEffect(() => {
     <div className="PORTFOLIO">
      <nav>
       <h2>Portfolio</h2>
-        <ul>
+        <ul className="nav-links">
         <li>Home</li>
         <li onClick={() => navigate("/About")}>About</li>
         <li onClick={() => navigate("/Skills")}>Skills</li>
